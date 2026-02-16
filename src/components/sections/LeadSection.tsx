@@ -137,7 +137,7 @@ const LeadSection = () => {
 
               <label className="grid gap-1.5 text-sm">
                 <span className="font-medium text-warm-brown">
-                  מייל 
+                  מייל * 
                 </span>
                 <input
                   className="rounded-xl border border-cream-300 bg-white px-4 py-3 text-warm-brown outline-none transition placeholder:text-warm-muted/70 focus:border-warm-accent"
