@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  direction: rtl;
+  --cream: #FAF7F2;
+  --warm-brown: #4A3F35;
+  --warm-accent: #B56576;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: "Rubik", system-ui, sans-serif;
+  background: var(--cream);
+  color: var(--warm-brown);
+}
